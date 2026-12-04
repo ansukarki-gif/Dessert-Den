@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recipe Details - Dessert Den</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Dessert Den</h2>
+
+            <ul>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="manage-profile.html">Manage Profile</a></li>
+            </ul>
+
+            <button class="logout-btn" onclick="logoutUser()">Logout</button>
+
+        </nav>
+    </header>
+
+    <section class="details-section">
+
+        <button class="back-btn" onclick="window.location.href='dashboard.html'">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to Dashboard
+        </button>
+
+        <div class="details-card">
+
+            <div class="details-image">
+                <img id="recipeImage" src="" alt="Dessert picture">
+            </div>
+
+            <div class="details-content">
+
+                <h1 id="recipeName">Recipe Name</h1>
+
+                <p id="recipeDescription">
+                    A sweet treat is on its way!
+                </p>
+
+                <h2>Recipe Information</h2>
+
+                <div class="recipe-information">
+
+                    <p><strong>Category:</strong> <span id="recipeCategory"></span></p>
+
+                    <p><strong>Time:</strong> <span id="recipeTime"></span></p>
+
+                    <p><strong>Difficulty:</strong> <span id="recipeDifficulty"></span></p>
+
+                    <p><strong>Servings:</strong> <span id="recipeServings"></span></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="recipe-steps-card">
+
+            <div class="recipe-column">
+                <h2><i class="fa-solid fa-basket-shopping"></i> Ingredients</h2>
+                <ul id="ingredientList"></ul>
+            </div>
+
+            <div class="recipe-column">
+                <h2><i class="fa-solid fa-utensils"></i> Method</h2>
+                <ol id="stepList"></ol>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

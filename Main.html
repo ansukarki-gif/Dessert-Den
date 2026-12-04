@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dessert Den</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Dessert Den</h2>
+            
+        </nav>
+    </header>
+
+
+    <section class="hero">
+
+        <div class="hero-image">
+            <img src="images/pic1.png" alt="Delicious dessert">
+        </div>
+
+        <div class="hero-content">
+
+            <h1>
+                Delight in Every Bite.
+                <span>A Little Slice of Happiness</span>
+            </h1>
+
+            <p>
+                Discover delightful dessert recipes,
+                explore sweet creations, and bring a little 
+                happiness to every bite with DessertDen.
+            </p>
+
+            <button class="browse-btn" onclick="openLogin()">
+                Browse
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <div class="login-popup" id="loginPopup">
+
+        <div class="login-box">
+
+            <span class="close-btn" onclick="closeLogin()">&times;</span>
+
+            <h2>Welcome Back!</h2>
+
+            <p>Login to find sweet recipe</p>
+
+            <form onsubmit="return loginUser()">
+
+                <input type="email" placeholder="Enter your email" required>
+
+                <input type="password" placeholder="Enter your password" required>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p class="register-text">
+                Don't have an account?
+                <a href="#" onclick="showRegister()">Register here</a>
+            </p>
+
+        </div>
+
+    </div>
+
+<div class="register-popup" id="registerPopup">
+
+    <div class="register-box">
+
+        <span class="close-btn" onclick="closeRegister()">&times;</span>
+
+        <h2>Create Account</h2>
+        <p>Join DessertDen and learn dessert recipe.</p>
+
+        <form onsubmit="return registerUser(event)">
+
+            <input type="text" id="regName" placeholder="Full Name" required>
+
+            <input type="email" id="regEmail" placeholder="Email Address" required>
+
+            <input type="tel" id="regPhone" placeholder="Phone Number" required>
+
+            <input type="password" id="regPassword"
+            placeholder="Password" required>
+
+            <input type="password" id="confirmPassword"
+            placeholder="Confirm Password" required>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+        <p class="register-text">
+            Already have an account?
+            <a href="#" onclick="showLogin()">Login here</a>
+        </p>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

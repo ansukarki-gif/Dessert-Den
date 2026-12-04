@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Profile - Dessert Den</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body onload="loadProfile()">
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Dessert Den</h2>
+
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="manage-profile.html" class="active">Manage Profile</a></li>
+            </ul>
+
+            <button class="logout-btn" onclick="logoutUser()">Logout</button>
+
+        </nav>
+    </header>
+
+
+      <section class="profile-section">
+
+        <div class="profile-heading">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <h1>Manage <span>Profile</span></h1>
+
+            <p>View and update your Dessert Den account information.</p>
+
+        </div>
+
+
+    
+        <form class="profile-form" onsubmit="return updateProfile()">
+
+            <label for="profileName">Full Name</label>
+            <input type="text" id="profileName" placeholder="Enter your full name" required>
+
+            <label for="profileEmail">Email Address</label>
+            <input type="email" id="profileEmail" placeholder="Enter your email" required>
+
+            <label for="profilePhone">Phone Number</label>
+            <input type="tel" id="profilePhone" placeholder="Enter your phone number" required>
+
+            <button type="submit" class="profile-save-btn">
+                Save Changes
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

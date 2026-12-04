@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Dessert Den</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Dessert Den</h2>
+
+            <ul>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="manage-profile.html">Manage Profile</a></li>
+            </ul>
+
+            <button class="logout-btn" onclick="logoutUser()">Logout</button>
+
+        </nav>
+    </header>
+
+
+    <section class="dashboard">
+
+        <div class="dashboard-heading">
+            <h1>Find delicious <span>Dessert Recipe</span></h1>
+            <p>Explore delicious dessert recipes and 
+                create sweet moments at home.</p>
+        </div>
+
+
+        <div class="sweet-container">
+
+            <div class="sweet-card">
+                <img src="images/pic2.jpg" alt="Cake">
+                <h3>Chocolate Mug Cake</h3>
+                <button class="view-btn" onclick="showrecipe('cake')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="sweet-card">
+                <img src="images/pic3.jpg" alt="Ladoo">
+                <h3>Coconut Ladoo</h3>
+                <button class="view-btn" onclick="showrecipe('ladoo')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="sweet-card">
+                <img src="images/pic4.jpg" alt="Jamun">
+                <h3>Bread Gulab Jamun</h3>
+                <button class="view-btn" onclick="showrecipe('jamun')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="sweet-card">
+                <img src="images/pic5.jpg" alt="Fudge">
+                <h3>Chocolate Fudge</h3>
+                <button class="view-btn" onclick="showrecipe('fudge')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="sweet-card">
+                <img src="images/pic6.jpg" alt="Kheer">
+                <h3>Rice Kheer</h3>
+                <button class="view-btn" onclick="showrecipe('kheer')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="sweet-card">
+                <img src="images/pic7.jpg" alt="Pancakes">
+                <h3>Banana Pancakes</h3>
+                <button class="view-btn" onclick="showrecipe('pancakes')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="sweet-card">
+                <img src="images/pic8.jpg" alt="Custard">
+                <h3>Caramel Custard</h3>
+                <button class="view-btn" onclick="showrecipe('custard')">
+                    View Recipe
+                </button>
+            </div>
+
+            <div class="sweet-card">
+                <img src="images/pic9.jpg" alt="Truffles">
+                <h3>Chocolate Truffles</h3>
+                <button class="view-btn" onclick="showrecipe('truffles')">
+                    View Recipe
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
