@@ -1,0 +1,7 @@
+# README – Dessert Den
+
+Dessert Den is a dessert recipe website developed using HTML, CSS and JavaScript. The main purpose of this project is to provide users with a simple and user-friendly platform where they can explore different dessert recipes and learn how to prepare them at home. The website includes a homepage, login and registration interfaces, a dashboard displaying various dessert recipes, an About Us page and a Manage Profile page.
+
+HTML is used to create the structure of the website, CSS is used to design and style the webpages, and JavaScript is used to add interactive features and functionality. The website allows users to browse different desserts, view their ingredients, preparation steps, cooking time and difficulty level. It also provides options to register, access the login interface, update profile information and log out. LocalStorage is used to store basic user information and the selected recipe in the browser.
+
+The main objective of Dessert Den is to make discovering and preparing desserts simple and enjoyable while providing practical experience in front-end web development. Through this project, I gained knowledge of HTML elements, CSS styling, JavaScript functions, DOM manipulation, arrays, objects and browser storage. Although the current version does not include a backend server or database, it provides a foundation for future improvements such as secure user authentication, a larger recipe collection, search functionality and favourite recipe options.
